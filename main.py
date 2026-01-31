@@ -6,7 +6,7 @@ app = FastAPI()
 # Load model (small model recommended)
 generator = pipeline(
     "text-generation",
-    model="mistralai/Mistral-7B-Instruct-v0.2"
+    model="mistralai/mistral-7b-instruct:free"
 )
 
 @app.get("/")
